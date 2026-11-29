@@ -117,7 +117,8 @@ export default function useMicrophone({
         "audio/webm",
         "audio/mp4",
       ];
-
+       
+  
       const supportedType = preferredTypes.find((type) =>
         MediaRecorder.isTypeSupported(type)
       );

@@ -32,7 +32,7 @@ function AudioVisualizer({ waveform }) {
     const centerY = height / 2;
 
     waveform.forEach((value, index) => {
-      const barHeight = value * height;
+      const barHeight = value * ((height / 1.5));
 
       // Position each bar using its width + gap
       const x = index * (barWidth + gap);

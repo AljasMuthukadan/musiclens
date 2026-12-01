@@ -76,6 +76,9 @@ function App() {
     setStatus("idle");
   };
 
+  // -----------------------------------
+  //  Derived state
+  // -----------------------------------
   const hasResult = status === "complete";
 
   // -----------------------------------

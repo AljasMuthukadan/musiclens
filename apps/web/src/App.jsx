@@ -62,8 +62,14 @@ function App() {
   // -----------------------------------
 
   const [activeTab, setActiveTab] = useState("upload");
+  // -----------------------------------
+  //  Application state
+  // -----------------------------------
   const [mobileMenu, setMobileMenu] = useState(false);
   const [error, setError] = useState("");
+  // -----------------------------------
+  //  Waveform state
+  // -----------------------------------
   const [waveform, setWaveform] = useState([]);
   
   // -----------------------------------
@@ -71,6 +77,9 @@ function App() {
   // -----------------------------------
 
   const [status, setStatus] = useState("idle");
+ // -----------------------------------
+ //  Reset analysis state
+  // -----------------------------------
 
   const resetAnalysis = () => {
     setStatus("idle");

@@ -1,5 +1,6 @@
 const MAX_FILE_SIZE = 100 * 1024 * 1024;
 
+// Supported audio formats: mp3, wav, ogg, m4a, flac, webm
 const SUPPORTED_FORMATS =
   /\.(mp3|wav|ogg|m4a|flac|webm)$/i;
 

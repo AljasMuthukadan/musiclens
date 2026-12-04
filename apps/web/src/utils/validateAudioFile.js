@@ -23,6 +23,6 @@ export function validateAudioFile(file) {
   if (file.size > MAX_FILE_SIZE) {
     return "File size must not exceed 100 MB.";
   }
-
+// If all checks pass, return null (no error)
   return null;
 }

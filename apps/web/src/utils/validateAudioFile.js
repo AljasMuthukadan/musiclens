@@ -3,7 +3,7 @@ const MAX_FILE_SIZE = 100 * 1024 * 1024;
 // Supported audio formats: mp3, wav, ogg, m4a, flac, webm
 const SUPPORTED_FORMATS =
   /\.(mp3|wav|ogg|m4a|flac|webm)$/i;
-
+// This function validates an audio file based on several criteria:
 export function validateAudioFile(file) {
   if (!file) {
     return "No audio file selected.";

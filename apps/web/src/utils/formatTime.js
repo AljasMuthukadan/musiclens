@@ -3,6 +3,8 @@ export function formatTime(seconds) {
     return "0:00";
   }
 
+  // Calculate minutes and remaining seconds
+  // Use Math.floor to get whole minutes and seconds
   const minutes = Math.floor(seconds / 60);
   const remaining = Math.floor(seconds % 60);
 

@@ -8,5 +8,6 @@ export function formatTime(seconds) {
   const minutes = Math.floor(seconds / 60);
   const remaining = Math.floor(seconds % 60);
   // console.log(`formatTime: seconds=${seconds}, minutes=${minutes}, remaining=${remaining}`);
+  // 
   return `${minutes}:${String(remaining).padStart(2, "0")}`;
 }

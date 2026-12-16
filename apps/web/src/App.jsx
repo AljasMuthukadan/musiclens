@@ -18,7 +18,7 @@ import AudioInput from "./components/AudioInput";
 import NavBar from "./components/ui/NavBar";
 
 import { formatTime } from "./utils/formatTime";
-
+// Custom hooks
 import useAudio from "./hooks/useAudio";
 import useHistory from "./hooks/useHistory";
 import useMicrophone from "./hooks/useMicrophone";
